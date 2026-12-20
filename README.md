@@ -2,7 +2,7 @@
 
 I built a small version of an episode pricing workflow: a pandas pipeline that checks claims quality, groups clean claims into total knee replacement episodes, and proposes a bundled price.
 
-Live results page: _add Netlify link here after deploying_
+Live results page: https://episode-claims-analytics.netlify.app
 
 ## Key results
 

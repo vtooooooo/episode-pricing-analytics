@@ -1,0 +1,56 @@
+{
+  "as_of_date": "2026-01-31",
+  "rows_in": 25518,
+  "rows_clean": 24380,
+  "rows_rejected": 1138,
+  "pct_kept": 95.54,
+  "reject_counts": {
+    "unparseable_value": 0,
+    "missing_key_field": 126,
+    "exact_duplicate_row": 127,
+    "conflicting_claim_id": 254,
+    "non_positive_amount": 127,
+    "paid_before_service": 126,
+    "future_service_date": 126,
+    "unknown_member_id": 126,
+    "outside_eligibility": 126
+  },
+  "checks": [
+    {
+      "reason": "unparseable_value",
+      "description": "Dates must parse as dates and allowed_amount must be numeric."
+    },
+    {
+      "reason": "missing_key_field",
+      "description": "member_id and cpt_code must not be missing or blank."
+    },
+    {
+      "reason": "exact_duplicate_row",
+      "description": "Rows identical in every column: first copy kept, later copies rejected."
+    },
+    {
+      "reason": "conflicting_claim_id",
+      "description": "A claim_id on more than one (differing) row: all copies rejected."
+    },
+    {
+      "reason": "non_positive_amount",
+      "description": "allowed_amount must be greater than zero."
+    },
+    {
+      "reason": "paid_before_service",
+      "description": "paid_date must not be earlier than service_date."
+    },
+    {
+      "reason": "future_service_date",
+      "description": "service_date must not be after the as-of date."
+    },
+    {
+      "reason": "unknown_member_id",
+      "description": "member_id must exist in the members file."
+    },
+    {
+      "reason": "outside_eligibility",
+      "description": "service_date must fall within the member's eligibility window (inclusive)."
+    }
+  ]
+}

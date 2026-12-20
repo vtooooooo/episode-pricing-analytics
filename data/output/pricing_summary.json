@@ -1,0 +1,49 @@
+{
+  "episode_name": "Total knee replacement",
+  "cost_summary": {
+    "count": 298,
+    "mean": 23027.29,
+    "median": 21031.82,
+    "p25": 19469.96,
+    "p75": 24092.96,
+    "p95": 33461.19,
+    "avg_pre": 502.79,
+    "share_pre": 0.0218,
+    "avg_surgery": 19456.7,
+    "share_surgery": 0.8449,
+    "avg_post": 3067.8,
+    "share_post": 0.1332
+  },
+  "bundled_price": {
+    "cap_value": 33461.19,
+    "bundled_price": 22620.87,
+    "n_capped": 15,
+    "n_at_or_under_price": 207,
+    "n_over_price": 91,
+    "flagged_providers": [
+      {
+        "provider_id": "P02",
+        "provider_name": "Lakeshore Orthopedic Hospital",
+        "mean_capped_cost": 32149.46,
+        "difference_vs_price": 9528.59,
+        "total_excess": 181043.21
+      },
+      {
+        "provider_id": "P08",
+        "provider_name": "Granite Peak Orthopedic Surgery Center",
+        "mean_capped_cost": 29299.34,
+        "difference_vs_price": 6678.47,
+        "total_excess": 133569.4
+      },
+      {
+        "provider_id": "P01",
+        "provider_name": "Riverside Orthopedic Surgery Center",
+        "mean_capped_cost": 29492.11,
+        "difference_vs_price": 6871.24,
+        "total_excess": 137424.8
+      }
+    ]
+  },
+  "n_providers_included": 15,
+  "n_providers_excluded": 0
+}

@@ -1,0 +1,16 @@
+provider_id,provider_name,facility_type,state
+P01,Riverside Orthopedic Surgery Center,Surgery Center,CT
+P02,Lakeshore Orthopedic Hospital,Hospital,NY
+P03,Summit Orthopedic Surgery Center,Surgery Center,NJ
+P04,Harbor Orthopedic Surgery Center,Surgery Center,CT
+P05,Maple Grove Orthopedic Surgery Center,Surgery Center,CT
+P06,Cedar Ridge Orthopedic Surgery Center,Surgery Center,MA
+P07,Pinecrest Orthopedic Hospital,Hospital,NJ
+P08,Granite Peak Orthopedic Surgery Center,Surgery Center,MA
+P09,Bayview Orthopedic Hospital,Hospital,NY
+P10,Oakridge Orthopedic Surgery Center,Surgery Center,MA
+P11,Northgate Orthopedic Hospital,Hospital,NY
+P12,Westfield Orthopedic Hospital,Hospital,NJ
+P13,Stonebridge Orthopedic Surgery Center,Surgery Center,CT
+P14,Ironwood Orthopedic Surgery Center,Surgery Center,MA
+P15,Silver Creek Orthopedic Hospital,Hospital,NY

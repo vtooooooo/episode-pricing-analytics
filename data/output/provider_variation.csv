@@ -1,0 +1,16 @@
+provider_id,provider_name,facility_type,episode_count,median_cost,ratio_to_overall_median,flagged
+P02,Lakeshore Orthopedic Hospital,Hospital,19,32566.6,1.5484,True
+P08,Granite Peak Orthopedic Surgery Center,Surgery Center,20,29288.07,1.3926,True
+P01,Riverside Orthopedic Surgery Center,Surgery Center,20,29075.22,1.3824,True
+P10,Oakridge Orthopedic Surgery Center,Surgery Center,20,21747.24,1.034,False
+P15,Silver Creek Orthopedic Hospital,Hospital,20,21607.33,1.0274,False
+P13,Stonebridge Orthopedic Surgery Center,Surgery Center,20,21335.43,1.0144,False
+P14,Ironwood Orthopedic Surgery Center,Surgery Center,20,21112.41,1.0038,False
+P07,Pinecrest Orthopedic Hospital,Hospital,20,21044.28,1.0006,False
+P05,Maple Grove Orthopedic Surgery Center,Surgery Center,19,20491.14,0.9743,False
+P09,Bayview Orthopedic Hospital,Hospital,20,20098.12,0.9556,False
+P11,Northgate Orthopedic Hospital,Hospital,20,19924.5,0.9474,False
+P03,Summit Orthopedic Surgery Center,Surgery Center,20,19408.4,0.9228,False
+P04,Harbor Orthopedic Surgery Center,Surgery Center,20,19355.72,0.9203,False
+P06,Cedar Ridge Orthopedic Surgery Center,Surgery Center,20,18992.34,0.903,False
+P12,Westfield Orthopedic Hospital,Hospital,20,18828.76,0.8953,False
